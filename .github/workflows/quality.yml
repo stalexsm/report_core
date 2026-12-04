@@ -172,7 +172,7 @@ jobs:
         with:
           persist-credentials: false
       # v2
-      - uses: taiki-e/install-action@a4d3f3f761dcd95cce1b72cb61cb6d1963438177
+      - uses: taiki-e/install-action@073e1fd0bc889c9aee68dbaaa927cde1b5653a83
         with:
           tool: cargo-deny
       - name: cargo deny check
