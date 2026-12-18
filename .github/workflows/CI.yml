@@ -147,7 +147,7 @@ jobs:
 
       # MSRV из Cargo.toml может быть выше предустановленного на раннере rustc.
       # stable
-      - uses: dtolnay/rust-toolchain@683b588c487a69d01f6c6ddf40f036ff682cc2c8
+      - uses: dtolnay/rust-toolchain@d915a31d3cb64096b97269d1c7dd6373c82e7d31
         with:
           toolchain: stable
 
@@ -190,7 +190,7 @@ jobs:
       # MSRV из Cargo.toml может быть выше предустановленного на раннере rustc
       # (macos-15-intel: rustc 1.98.0 при MSRV 1.99 — сборка 0.13.0 упала).
       # stable
-      - uses: dtolnay/rust-toolchain@683b588c487a69d01f6c6ddf40f036ff682cc2c8
+      - uses: dtolnay/rust-toolchain@d915a31d3cb64096b97269d1c7dd6373c82e7d31
         with:
           toolchain: stable
 
